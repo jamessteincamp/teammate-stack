@@ -6,7 +6,7 @@ Running record of stack audits. Cadence: quarterly. The stack is a living docume
 
 [How it was built — e.g. pre-draft-and-interview against existing notes, a CV, persistent AI memory, and direct conversation. Which files are fully personalized and which are still template. Known open items, so the next audit knows what to check.]
 
-**Method current to template commit: [hash].**
+**Method current to method-copy commit: [hash].**
 
 **Next audit due: [month, year].** Check:
 
@@ -20,7 +20,7 @@ Running record of stack audits. Cadence: quarterly. The stack is a living docume
 - Which open questions in 05 have been settled by experience
 - Which rules in 05 — and which cautions in persistent memory — no longer earn their place: the reason has lapsed, or the rule answered one bad session rather than a pattern. Remove them, work with the stack for a few weeks, and restore only what you miss.
 - Every per-project memory folder your tools keep: promote what holds across projects, delete what is said elsewhere, move working state to its issue
-- The template’s history since the commit recorded above: each change ported, adapted or declined, and the new commit recorded
+- The method copy’s history since the commit recorded above: each change ported, adapted or declined, and the new commit recorded
 
 ## [YYYY-MM-DD] — [What changed]
 

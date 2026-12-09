@@ -7,7 +7,7 @@
 ## Context loaded once (working now)
 
 - **This stack** — identity, voice, anti-style, context, rules. The thing that used to be re-explained every session, written down once.
-- **[Persistent memory, if your AI tool has it]** — a cache of this stack, never a source. Name each kind your tools keep (account-wide, per project, per repository), what each holds, and where a lesson goes when it outgrows one project. Corrections go in the stack; memory follows.
+- **[Persistent memory, if your AI tool has it]** — name each kind your tools keep (account-wide, per project, per repository) and what each holds. Account-wide memory is a cache of this stack, never a source: corrections go in the stack, and memory follows. Per-project memory is a staging area: say where a lesson goes when it outgrows one project.
 
 ## Automations already running
 
