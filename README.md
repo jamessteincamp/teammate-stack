@@ -34,7 +34,7 @@ Expect the first version to take an afternoon and to be about seventy percent ri
 
 ## How to use it
 
-At the start of a session, point the AI at the folder and use an opener from `06-opening-move.md`. If your AI tool has persistent memory, have that memory *point to* the stack rather than duplicate it — the stack is the canonical home; memory is a cache.
+At the start of a session, point the AI at the folder and use an opener from `06-opening-move.md`. If your AI tool has persistent memory, have that memory *point to* the stack rather than duplicate it — the stack is the canonical home; memory is a cache. Point it at the stack without the private section of `01-identity.md`.
 
 Some tools also keep memory per project, written by the AI while it works (Claude Code keeps one per repository). Treat it as a staging area. When a lesson proves true outside the project that taught it, it moves up — into the stack, a global instruction file, a skill or a hook — and the memory is deleted; working state belongs on the issue or in the project’s own docs. Such memory may have no filter for sensitive topics, so don’t point the sessions that write it — coding sessions, typically — at `01-identity.md`: give them the rules its private facts produce, not the facts.
 
