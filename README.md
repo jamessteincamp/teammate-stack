@@ -58,7 +58,7 @@ If you ever share your stack, that section is the first thing to remove.
 
 If you use AI at work and at home, keep two stacks and a firewall between them. General-purpose method (a pushback protocol, an ask-vs-act rule, the leverage ladder) can be ported from one to the other; identity, context, and anything specific to either world should not be. Record every port in `AUDIT-LOG.md`, including what you deliberately *didn’t* port.
 
-Send ports through this template rather than straight from one stack to the other: a lesson is de-identified once, here, and each stack takes it from here. Each stack’s audit log records which commit of the template its method is current to; at each audit, read the template’s history since that commit and port, adapt or decline each change.
+Send ports through a method-only copy of this template rather than straight from one stack to the other: a lesson is stripped of anything personal or confidential once, there, and each stack takes it from there. Removing names is not enough — a work lesson can carry strategy, client detail or a proprietary process — so if your copy is public, port into it only what you would publish, and keep the rest in a private copy. Each stack’s audit log records which commit of that copy its method is current to; at each audit, read its history since that commit and port, adapt or decline each change.
 
 ## A stack for someone else
 
