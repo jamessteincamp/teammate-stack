@@ -36,6 +36,8 @@ Expect the first version to take an afternoon and to be about seventy percent ri
 
 At the start of a session, point the AI at the folder and use an opener from `06-opening-move.md`. If your AI tool has persistent memory, have that memory *point to* the stack rather than duplicate it — the stack is the canonical home; memory is a cache.
 
+Some tools also keep memory per project, written by the AI while it works (Claude Code keeps one per repository). Treat it as a staging area. When a lesson proves true outside the project that taught it, it moves up — into the stack, a global instruction file, a skill or a hook — and the memory is deleted; working state belongs on the issue or in the project’s own docs. Such memory may have no filter for sensitive topics, so keep the private section of `01-identity.md` out of the sessions that write it.
+
 Some principles the worked examples encode, which you may or may not share:
 
 - **The AI sharpens the thinking; it does not do the thinking.** Synthesis that happens in the AI’s fingers doesn’t compound in your head.
@@ -55,6 +57,20 @@ If you ever share your stack, that section is the first thing to remove.
 ## Keeping two stacks
 
 If you use AI at work and at home, keep two stacks and a firewall between them. General-purpose method (a pushback protocol, an ask-vs-act rule, the leverage ladder) can be ported from one to the other; identity, context, and anything specific to either world should not be. Record every port in `AUDIT-LOG.md`, including what you deliberately *didn’t* port.
+
+Send ports through this template rather than straight from one stack to the other: a lesson is de-identified once, here, and each stack takes it from here. Each stack’s audit log records which commit of the template its method is current to; at each audit, read the template’s history since that commit and port, adapt or decline each change.
+
+## A stack for someone else
+
+You may build a stack for a person whose work you support — a partner, a client, a collaborator with a venture of their own. The method is the same. Three things change.
+
+**Split the person from the venture.** One folder answers *who is this person?* — identity, voice, anti-style, how they want to be worked with, what the AI may touch. The other answers *what governs the venture?* — what it is and promises, the rules everything it publishes follows, the kits and plans it works from. The test for where something goes: would it still be true if they wrote a cookbook? Then it is about the person. Is it how the venture makes things, or what it follows? Then it is the venture’s. Number the rules straight through both folders, so a rule is cited by its number from anywhere.
+
+**Write down who decides what.** Their voice, their identity and the venture’s editorial rules change only with their yes. How the system works — the AI’s working rules, its tools, what it may touch — can be yours to decide, provided they can reverse any of it by saying so. Without the split, every system question becomes a question to them, and their time goes on the machinery instead of the work.
+
+**Say what the stack is not.** A venture’s stack sits beside a record: notes, sources, what has been said and promised. The stack answers *who is speaking and how*; the record answers *what is true and where it came from*. When they disagree, the stack wins on how to sound and how to work, and the record wins on facts. Nothing in the stack is cited as evidence.
+
+Their private facts follow the pattern in *On private facts*, in their own identity file, and they decide what goes there. Their stack and yours share method only, and only through this template.
 
 ## License
 
